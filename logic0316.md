@@ -1,4 +1,4 @@
-```
+```lean
 theorem question1 (U) (A B C : U → Prop) :
     (∀ z, A z ∧ B z → C z) → ((∃ y, A y ∧ B y) → (∃ x, A x ∧ C x)) :=
 assume h1,
