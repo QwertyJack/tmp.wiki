@@ -74,3 +74,11 @@ CPU times: user 32.1 s, sys: 15 s, total: 47.1 s
 Wall time: 47.1 s
 
 ```
+
+And
+
+```
+$ ls -lah
+-rw-r--r--  1 jack users 322M 9月   1 22:46 test.s3db
+-rw-r--r--  1 jack users 746M 9月   1 22:46 test.shlv
+```
